@@ -4,8 +4,8 @@
         "en": "Glass Sections Collection"
     },
     "description": {
-        "ar": null,
-        "en": null
+        "ar": "خمسة أقسام بتأثير زجاجي أنيق: هيرو رئيسي، مزايا، قصة العلامة، آراء العملاء، وعرض محدود بعدّاد، مع تحكم كامل بألوان الخلفية والنص والتمييز من لوحة التحكم.",
+        "en": "Five elegant glass-effect sections: hero, features, brand story, reviews and a countdown offer, with full control over background, text and accent colors from the dashboard."
     },
     "author_email": "templify.sa@gmail.com",
     "support_url": "https://salla.sa/Templify/تواصل-معنا/page-1493658212",
@@ -44,7 +44,7 @@
                     "format": "text",
                     "label": "نص الإعلان",
                     "required": false,
-                    "value": "مجموعة الخريف الآن متوفرة"
+                    "value": "تشكيلة جديدة الآن متوفرة"
                 },
                 {
                     "id": "badge_url",
@@ -62,7 +62,7 @@
                     "format": "text",
                     "label": "العنوان - السطر الأول",
                     "required": false,
-                    "value": "رائحـــة"
+                    "value": "تجــــربة"
                 },
                 {
                     "id": "title_highlight",
@@ -71,7 +71,7 @@
                     "format": "text",
                     "label": "العنوان - الكلمة المميزة",
                     "required": false,
-                    "value": "تنمو"
+                    "value": "تتألــق"
                 },
                 {
                     "id": "title_2",
@@ -89,7 +89,7 @@
                     "format": "textarea",
                     "label": "الوصف",
                     "required": false,
-                    "value": "عطور فاخرة مستوحاة من عمق الغابة، تمزج بين نقاء الطبيعة وحرفية الصنع لتترك أثرًا لا يُنسى"
+                    "value": "منتجات مختارة بعناية تجمع بين جودة الصنع والتصميم الراقي، لتترك أثرًا لا يُنسى"
                 },
                 {
                     "id": "btn_text",
@@ -98,7 +98,7 @@
                     "format": "text",
                     "label": "نص الزر",
                     "required": false,
-                    "value": "اكتشـف المجمـوعة"
+                    "value": "اكتشــف المجموعة"
                 },
                 {
                     "id": "btn_url",
@@ -118,6 +118,24 @@
                     "required": false,
                     "value": false,
                     "selected": false
+                },
+                {
+                    "id": "bg_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية",
+                    "required": false,
+                    "value": "#0B0F0A"
+                },
+                {
+                    "id": "text_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص",
+                    "required": false,
+                    "value": "#FFFFFF"
                 },
                 {
                     "id": "accent_color",
@@ -146,10 +164,10 @@
                     "maxLength": 4,
                     "value": [
                         {
-                            "trust_items.text": "مكوّنات طبيعية 100%"
+                            "trust_items.text": "جودة مضمونة"
                         },
                         {
-                            "trust_items.text": "شحن فاخر مجاني"
+                            "trust_items.text": "شحن سريع"
                         },
                         {
                             "trust_items.text": "ضمان الاستبدال"
@@ -178,19 +196,19 @@
                     "maxLength": 4,
                     "value": [
                         {
-                            "cards.icon": "sicon-package",
+                            "cards.icon": "sicon-crown",
                             "cards.title": "حرفية مضمونة",
-                            "cards.text": "كل زجاجة تمر بمراحل فحص دقيقة، لضمان جودة تستحق اسمك"
+                            "cards.text": "كل منتج يمر بمراحل فحص دقيقة، لضمان جودة تستحق ثقتك"
                         },
                         {
                             "cards.icon": "sicon-clock",
-                            "cards.title": "ثبات يدوم",
-                            "cards.text": "تركيبة مركّزة تمنحك رائحة تدوم طوال اليوم، بثبات وعمق ملحوظ"
+                            "cards.title": "جودة تدوم",
+                            "cards.text": "مواد مختارة بعناية تمنح منتجك متانة وأداءً يدوم طويلاً"
                         },
                         {
-                            "cards.icon": "sicon-wallet",
-                            "cards.title": "مكوّنات نقية",
-                            "cards.text": "نستخلص كل عطر من مصادر طبيعية مختارة بعناية، من دون أي إضافات صناعية"
+                            "cards.icon": "sicon-favorite",
+                            "cards.title": "تصميم مدروس",
+                            "cards.text": "كل تفصيل صُمّم بعناية ليمنحك تجربة استخدام متكاملة وأنيقة"
                         }
                     ],
                     "fields": [
@@ -224,15 +242,511 @@
                     ]
                 }
             ]
+        },
+        {
+            "title": "Glass Features",
+            "icon": "sicon-layout-grid",
+            "name": "glass-features",
+            "key": "d5f47a1a-1393-4690-9b12-87eabc41e175",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "section_title",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "required": false,
+                    "value": "لماذا نحن؟"
+                },
+                {
+                    "id": "section_text",
+                    "icon": "sicon-typography",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "نص توضيحي",
+                    "required": false,
+                    "value": "مميزات تجعل تجربتك معنا مختلفة من أول طلب"
+                },
+                {
+                    "id": "use_store_color",
+                    "icon": "sicon-toggle-off",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "استخدام اللون الرئيسي للمتجر",
+                    "required": false,
+                    "value": false,
+                    "selected": false
+                },
+                {
+                    "id": "bg_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية",
+                    "required": false,
+                    "value": "#0B0F0A"
+                },
+                {
+                    "id": "text_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص",
+                    "required": false,
+                    "value": "#FFFFFF"
+                },
+                {
+                    "id": "accent_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "اللون المميز",
+                    "required": false,
+                    "value": "#C6F432",
+                    "conditions": [
+                        {
+                            "id": "use_store_color",
+                            "operation": "=",
+                            "value": false
+                        }
+                    ]
+                },
+                {
+                    "id": "features",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "المزايا",
+                    "item_label": "ميزة",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 6,
+                    "value": [
+                        {
+                            "features.icon": "sicon-crown",
+                            "features.title": "جودة مضمونة",
+                            "features.text": "نختار كل منتج بعناية لتحصل على جودة تستحق ثقتك"
+                        },
+                        {
+                            "features.icon": "sicon-clock",
+                            "features.title": "توصيل سريع",
+                            "features.text": "نجهّز طلبك ونوصله في أسرع وقت ممكن"
+                        },
+                        {
+                            "features.icon": "sicon-favorite",
+                            "features.title": "دعم متواصل",
+                            "features.text": "فريقنا جاهز للإجابة عن استفساراتك في أي وقت"
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "features.icon",
+                            "icon": "sicon-image",
+                            "type": "string",
+                            "format": "icon",
+                            "label": "الأيقونة",
+                            "required": false,
+                            "value": "sicon-crown"
+                        },
+                        {
+                            "id": "features.title",
+                            "icon": "sicon-format-text-alt",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "required": false,
+                            "value": null
+                        },
+                        {
+                            "id": "features.text",
+                            "icon": "sicon-typography",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "الوصف",
+                            "required": false,
+                            "value": null
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Brand Story",
+            "icon": "sicon-image",
+            "name": "brand-story",
+            "key": "b6f9f2ee-0f7c-4272-838c-51085c9bfd42",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "image",
+                    "icon": "sicon-image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة القصة",
+                    "required": false,
+                    "value": null,
+                    "description": "* المقاس المناسب للصورة هو 800×1000 بكسل"
+                },
+                {
+                    "id": "eyebrow",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "الشارة الصغيرة",
+                    "required": false,
+                    "value": "قصتنا"
+                },
+                {
+                    "id": "title",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "required": false,
+                    "value": "بدأت بفكرة، ونمت بشغف"
+                },
+                {
+                    "id": "text",
+                    "icon": "sicon-typography",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "required": false,
+                    "value": "بدأنا برغبة صادقة في تقديم منتجات تجمع الجودة والتصميم الراقي، ونواصل اليوم رحلتنا مع عملائنا بالالتزام نفسه."
+                },
+                {
+                    "id": "btn_text",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر",
+                    "required": false,
+                    "value": "تعرّف علينا"
+                },
+                {
+                    "id": "btn_url",
+                    "icon": "sicon-link",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر",
+                    "required": false,
+                    "value": ""
+                },
+                {
+                    "id": "reverse",
+                    "icon": "sicon-toggle-off",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "عكس اتجاه التخطيط",
+                    "required": false,
+                    "value": false,
+                    "selected": false
+                },
+                {
+                    "id": "use_store_color",
+                    "icon": "sicon-toggle-off",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "استخدام اللون الرئيسي للمتجر",
+                    "required": false,
+                    "value": false,
+                    "selected": false
+                },
+                {
+                    "id": "bg_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية",
+                    "required": false,
+                    "value": "#0B0F0A"
+                },
+                {
+                    "id": "text_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص",
+                    "required": false,
+                    "value": "#FFFFFF"
+                },
+                {
+                    "id": "accent_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "اللون المميز",
+                    "required": false,
+                    "value": "#C6F432",
+                    "conditions": [
+                        {
+                            "id": "use_store_color",
+                            "operation": "=",
+                            "value": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Glass Reviews",
+            "icon": "sicon-chat-bubbles",
+            "name": "glass-reviews",
+            "key": "2e422fd5-7cb9-46a7-b1c7-096c156169ca",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "section_title",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "عنوان القسم",
+                    "required": false,
+                    "value": "آراء عملائنا"
+                },
+                {
+                    "id": "section_text",
+                    "icon": "sicon-typography",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "نص توضيحي",
+                    "required": false,
+                    "value": "تجارب حقيقية من عملاء اختاروا الثقة بنا"
+                },
+                {
+                    "id": "use_store_color",
+                    "icon": "sicon-toggle-off",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "استخدام اللون الرئيسي للمتجر",
+                    "required": false,
+                    "value": false,
+                    "selected": false
+                },
+                {
+                    "id": "bg_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية",
+                    "required": false,
+                    "value": "#0B0F0A"
+                },
+                {
+                    "id": "text_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص",
+                    "required": false,
+                    "value": "#FFFFFF"
+                },
+                {
+                    "id": "accent_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "اللون المميز",
+                    "required": false,
+                    "value": "#C6F432",
+                    "conditions": [
+                        {
+                            "id": "use_store_color",
+                            "operation": "=",
+                            "value": false
+                        }
+                    ]
+                },
+                {
+                    "id": "reviews",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "التقييمات",
+                    "item_label": "تقييم",
+                    "required": false,
+                    "minLength": 0,
+                    "maxLength": 6,
+                    "value": [
+                        {
+                            "reviews.name": "سارة أحمد",
+                            "reviews.role": "الرياض",
+                            "reviews.text": "جودة ممتازة وتغليف راقٍ، وصلني الطلب أسرع مما توقعت.",
+                            "reviews.stars": 5
+                        },
+                        {
+                            "reviews.name": "خالد العتيبي",
+                            "reviews.role": "جدة",
+                            "reviews.text": "تجربة شراء سلسة وخدمة عملاء متعاونة جداً.",
+                            "reviews.stars": 5
+                        },
+                        {
+                            "reviews.name": "نورة الدوسري",
+                            "reviews.role": "الدمام",
+                            "reviews.text": "المنتجات مطابقة للوصف تماماً، وسأكرر الطلب بالتأكيد.",
+                            "reviews.stars": 4
+                        }
+                    ],
+                    "fields": [
+                        {
+                            "id": "reviews.name",
+                            "icon": "sicon-format-text-alt",
+                            "type": "string",
+                            "format": "text",
+                            "label": "اسم العميل",
+                            "required": false,
+                            "value": null
+                        },
+                        {
+                            "id": "reviews.role",
+                            "icon": "sicon-format-text-alt",
+                            "type": "string",
+                            "format": "text",
+                            "label": "المدينة أو الصفة",
+                            "required": false,
+                            "value": null
+                        },
+                        {
+                            "id": "reviews.text",
+                            "icon": "sicon-typography",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "نص التقييم",
+                            "required": false,
+                            "value": null
+                        },
+                        {
+                            "id": "reviews.stars",
+                            "icon": "sicon-pencil-ruler",
+                            "type": "number",
+                            "format": "integer",
+                            "label": "عدد النجوم",
+                            "required": false,
+                            "value": 5,
+                            "minimum": 1,
+                            "maximum": 5
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Glass Countdown",
+            "icon": "sicon-clock",
+            "name": "glass-countdown",
+            "key": "2f93dc0c-14c4-4015-9ca6-7620a8dcdfde",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "title",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "العنوان",
+                    "required": false,
+                    "value": "عرض لفترة محدودة"
+                },
+                {
+                    "id": "text",
+                    "icon": "sicon-typography",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "النص",
+                    "required": false,
+                    "value": "لا تفوّت الفرصة، خصومات حصرية على منتجاتنا المختارة"
+                },
+                {
+                    "id": "end_date",
+                    "icon": "sicon-calendar-date",
+                    "type": "string",
+                    "format": "text",
+                    "label": "تاريخ ووقت انتهاء العرض",
+                    "required": false,
+                    "placeholder": "2027-12-31T23:59:00",
+                    "description": "اكتب التاريخ بهذه الصيغة: السنة-الشهر-اليوم ثم T ثم الساعة:الدقيقة:الثانية",
+                    "value": "2027-12-31T23:59:00"
+                },
+                {
+                    "id": "btn_text",
+                    "icon": "sicon-format-text-alt",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص الزر",
+                    "required": false,
+                    "value": "تسوّق الآن"
+                },
+                {
+                    "id": "btn_url",
+                    "icon": "sicon-link",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الزر",
+                    "required": false,
+                    "value": ""
+                },
+                {
+                    "id": "hide_expired",
+                    "icon": "sicon-toggle-off",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إخفاء القسم بعد انتهاء العرض",
+                    "required": false,
+                    "value": false,
+                    "selected": false
+                },
+                {
+                    "id": "use_store_color",
+                    "icon": "sicon-toggle-off",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "استخدام اللون الرئيسي للمتجر",
+                    "required": false,
+                    "value": false,
+                    "selected": false
+                },
+                {
+                    "id": "bg_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخلفية",
+                    "required": false,
+                    "value": "#0B0F0A"
+                },
+                {
+                    "id": "text_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص",
+                    "required": false,
+                    "value": "#FFFFFF"
+                },
+                {
+                    "id": "accent_color",
+                    "icon": "sicon-palette",
+                    "type": "string",
+                    "format": "color",
+                    "label": "اللون المميز",
+                    "required": false,
+                    "value": "#C6F432",
+                    "conditions": [
+                        {
+                            "id": "use_store_color",
+                            "operation": "=",
+                            "value": false
+                        }
+                    ]
+                }
+            ]
         }
     ],
     "templates": [
         {
-            "id": "4c9959f6-5764-4485-aa6f-e12ae9e3d071",
-            "path": "templates.forest-hero-default",
+            "id": "a1dc8f22-afd3-4eea-8c99-5ac6519b2c5a",
+            "path": "templates.dark-glass-default",
             "category_id": "665151403",
             "primary_color": "",
-            "thumbnail": "templates-thumbs/forest-hero-default.png",
+            "thumbnail": "templates-thumbs/dark-glass-default.png",
             "is_default": true
         }
     ]
