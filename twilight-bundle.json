@@ -748,6 +748,14 @@
             "primary_color": "",
             "thumbnail": "templates-thumbs/dark-glass-default.png",
             "is_default": true
+        },
+        {
+            "id": "dfe2a8ed-4a93-4279-80e5-09843bd8050c",
+            "path": "templates.glass-light",
+            "category_id": "665151403",
+            "primary_color": "",
+            "thumbnail": "templates-thumbs/glass-light.png",
+            "is_default": false
         }
     ]
 }
