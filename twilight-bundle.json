@@ -4,11 +4,11 @@
         "en": "Glass Sections Collection"
     },
     "description": {
-        "ar": "خمسة أقسام بتأثير زجاجي أنيق: هيرو رئيسي، مزايا، قصة العلامة، آراء العملاء، وعرض محدود بعدّاد، مع تحكم كامل بألوان الخلفية والنص والتمييز من لوحة التحكم.",
-        "en": "Five elegant glass-effect sections: hero, features, brand story, reviews and a countdown offer, with full control over background, text and accent colors from the dashboard."
+        "ar": null,
+        "en": null
     },
-    "author_email": "templify.sa@gmail.com",
-    "support_url": "https://salla.sa/Templify/تواصل-معنا/page-1493658212",
+    "author_email": "reem.alshraihi@gmail.com",
+    "support_url": "https://reem-alshraihi.framer.website/contact",
     "repository": "https://github.com/ReemShraihi/tw-hero-section",
     "components": [
         {
