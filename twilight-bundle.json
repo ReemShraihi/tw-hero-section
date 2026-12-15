@@ -746,16 +746,18 @@
             "path": "templates.dark-glass-default",
             "category_id": "665151403",
             "primary_color": "",
-            "thumbnail": "templates-thumbs/dark-glass-default.png",
-            "is_default": true
+            "thumbnail": "https://cdn.assets.salla.network/previews/8ww0gcqmsgb6/assets/595b23ff129c520300ed07d94b07312d15d9dc9a3d40dfddd23fd85b122f4fe7/templates-thumbs/dark-glass-default.png",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/8ww0gcqmsgb6/dark-glass-default"
         },
         {
             "id": "dfe2a8ed-4a93-4279-80e5-09843bd8050c",
             "path": "templates.glass-light",
             "category_id": "665151403",
             "primary_color": "",
-            "thumbnail": "templates-thumbs/glass-light.png",
-            "is_default": false
+            "thumbnail": "https://cdn.assets.salla.network/previews/8ww0gcqmsgb6/assets/54a4c9385f3cd89eda3aa3c309546a8d253c023619afa1fb8f63e1756df0bdc5/templates-thumbs/glass-light.png",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/8ww0gcqmsgb6/glass-light"
         }
     ]
 }
