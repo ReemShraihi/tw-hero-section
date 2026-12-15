@@ -742,6 +742,14 @@
     ],
     "templates": [
         {
+            "id": "a1dc8f22-afd3-4eea-8c99-5ac6519b2c5a",
+            "path": "templates.dark-glass-default",
+            "category_id": "665151403",
+            "primary_color": "",
+            "thumbnail": "templates-thumbs/dark-glass-default.png",
+            "is_default": true
+        },
+        {
             "id": "dfe2a8ed-4a93-4279-80e5-09843bd8050c",
             "path": "templates.glass-light",
             "category_id": "665151403",
